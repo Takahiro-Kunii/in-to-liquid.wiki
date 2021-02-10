@@ -66,7 +66,7 @@ Include /private/etc/apache2/extra/httpd-ssl.conf
 を書き換え、先ほど作った秘密鍵と証明書ファイルをそれぞれ設定する。
 ```
 SSLCertificateFile "/private/etc/apache2/server.crt"
-SSLCertificateKeyFile "/etc/apache2/ssl/server.key"
+SSLCertificateKeyFile "/private/etc/apache2/server.key"
 ```
 を
 ```
