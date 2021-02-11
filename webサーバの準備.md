@@ -24,7 +24,7 @@ sudo vi /private/etc/apache2/httpd.conf
 使っている`sudo`や`vi`といったunixコマンドの説明は省く。この後使う`vi`なども同様。
 linux sudo、linux コマンド、linux vi、などで検索すれば良い。
 
-とし、以下を探してコメントを外す（行の先頭に`#`があるとコメント文とみなされるので、`#`を削除する。これをコメントを外すという）。
+以下を探してコメントを外す（行の先頭に`#`があるとコメント文とみなされるので、`#`を削除する。これをコメントを外すという）。
 ```
 LoadModule socache_shmcb_module libexec/apache2/mod_socache_shmcb.so
 LoadModule ssl_module libexec/apache2/mod_ssl.so
