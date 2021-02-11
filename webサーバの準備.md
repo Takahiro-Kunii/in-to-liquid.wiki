@@ -83,7 +83,7 @@ https://localhost
 
 ##### 証明書について
 公的な証明書発行局から発行されたものではない証明書は、実質なんの証明にもならない。その点で言うと、ここで作成した証明書は偽物。<br/>
-自分でそれを承知で使う分には問題ないわけだが、macOSにはわからない。偽物と承知で使っていることをmacOSにも知らせるためには以下のキーチェーンへの登録を行う。ただ、これをしてもSafariやChromeは、公的な証明書ではないが大丈夫かと聞いてくる。
+自分でそれを承知で使う分には問題ないわけだが、macOSにはわからない。偽物と承知で使っていることをmacOSにも知らせるためには以下のキーチェーンへの登録を行う。ただ、これをしてもSafariやChromeは、公的な証明書ではないが大丈夫かと聞いてくる。加えてsafariの場合は、プライベートウィンドウでの表示でないと先に進めない。
 ```
 sudo security add-trusted-cert -d -r trustRoot -k /Library/Keychains/System.keychain /private/etc/apache2/server.crt
 ```
